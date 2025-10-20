@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estevão - Portfólio</title>
+
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Arquivo de estilo -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <nav class="navbar">
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="#inicio" class="navbar-link">Início</a></li>
+                <li><a href="#sobre" class="navbar-link">Sobre Mim</a></li>
+                <li><a href="#formacao" class="navbar-link">Formação</a></li>
+                <li><a href="#portfolio" class="navbar-link">Portfólio</a></li>
+                <li><a href="#contato" class="navbar-link">Contato</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Início -->
+    <main id="inicio" class="intro-section">
+        <div class="intro-container">
+            <img src="Foto de Estevão.jpeg" alt="Foto de Estevão" class="profile-photo" />
+            <h1 class="intro-title">Estevão Duarte</h1>
+        </div>
+    </main>
+
+    <!-- Sobre Mim -->
+    <section id="sobre" class="section">
+        <h2 class="section-title">Sobre Mim</h2>
+        <div class="section-content">
+            <p>
+                Me chamo Estevão, tenho 22 anos e sou apaixonado por <strong>tecnologia</strong> e <strong>inovação digital</strong>. Desde cedo me interesso por sistemas inteligentes e pela construção de soluções tecnológicas robustas. Atualmente, estou direcionando minha carreira para atuar de forma completa na <strong>Engenharia de Software</strong>, com o objetivo de estruturar e otimizar sistemas em empresas de diferentes setores.
+            </p>
+            <p>
+                Estou desenvolvendo competências sólidas em áreas como <strong>arquitetura de software</strong>, <strong>desenvolvimento web</strong> e <strong>automação de processos</strong>, utilizando tecnologias modernas e boas práticas de engenharia. Busco unir desempenho técnico com visão estratégica, contribuindo para a construção de soluções escaláveis e eficientes.
+            </p>
+            <p>
+                Acredito que minha <strong>proatividade</strong> e <strong>foco em resultados</strong> são diferenciais importantes para enfrentar desafios reais do mercado. Estou comprometido em evoluir constantemente e aplicar esse conhecimento na transformação digital de empresas por meio de <strong>software de qualidade</strong>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao" class="section">
+        <h2 class="section-title">Formação</h2>
+        <div class="section-content">
+             <p>Tenho conhecimento em <strong>HTML, CSS e JavaScript</strong>, que formam a base da minha atuação em desenvolvimento web. 
+                Além disso, estou expandindo minhas habilidades aprendendo <strong>Ruby</strong>, <strong>Python</strong> e também explorando o universo do <strong>desenvolvimento mobile</strong>,
+                com foco em criar aplicações modernas e funcionais para diferentes plataformas.
+            </p>
+            <p>
+                Busco constantemente aprimorar minha capacidade técnica e minha <strong>versatilidade</strong> como desenvolvedor, visando atuar de forma completa no ciclo de desenvolvimento de software.
+               <br> <br> Tenho inglês intermediário, o que me permite desenvolver dialogos de média intensidade com os falantes da língua, de forma estratégica, sendo essa área meu atual foco de desenvolvimento em idiomas
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio" class="section">
+        <h2 class="section-title">Portfólio</h2>
+        <p>
+                Esta seção está em desenvolvimento! Atualmente, estou dedicando esforços a aprender sobre <strong>HTML, CSS, JavaScript</strong> e <strong>Python/Ruby</strong>,
+                com foco em <strong>Front-End Responsivo</strong> e <strong>Engenharia de Prompt (IA Generativa)</strong>, para efetivamente colocar em prática de forma rápida e segura.
+                Estou desenvolvendo protótipos e estudos de caso detalhados que compartilharei em breve, para demonstrar minhas habilidades e processos.
+            </p>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section">
+        <h2 class="section-title">Contato</h2>
+        <form id="contactForm" class="contact-form">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+</html>
